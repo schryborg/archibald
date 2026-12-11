@@ -1,8 +1,8 @@
 name: Mirror main to GitHub
 
 on:
-  push:
-    branches: [main]
+  schedule:
+    - cron: '0 1 * * *'
   workflow_dispatch:
 
 permissions:
