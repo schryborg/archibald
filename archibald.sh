@@ -186,5 +186,6 @@ esac
 
 git config --global user.email "luke@schryborg.de"
 git config --global user.name "luke"
+gsettings set org.gnome.desktop.interface color-scheme prefer-dark
 
 echo "Installation done! Remember to create ssh keys: \n ssh-keygen -t ed25519 \n ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_gitea -C \"luke@schryborg.de\""
